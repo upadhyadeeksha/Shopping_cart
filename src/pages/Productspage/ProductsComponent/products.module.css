@@ -1,0 +1,62 @@
+body{
+    margin-top: 10px;
+}
+
+
+.cartcount{
+    margin-top:10px;
+    text-align: center;
+    margin-left: 43%;
+    height:50px;
+}
+
+
+.cartdiv{
+    
+    height:20px;
+   
+    
+}
+
+
+.myprod{
+    display: flex;
+    flex-direction: row;
+    gap:50px;
+    padding-top:40px;
+    flex-wrap:wrap
+}
+
+.prodbox {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: rgb(195, 203, 205);
+    height: 170px;
+}
+
+
+.serchbar {
+    width: 60%;
+    padding: 10px 15px;
+    margin: 20px auto;
+    display: block;
+    border: 1px solid #dfdcdc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.logout{
+    margin-left: 90%;
+    height:40px;
+    width:60px
+}
+
+
+
